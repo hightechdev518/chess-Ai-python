@@ -1,1 +1,1 @@
-# chess-Ai-python
+# Chess-Aipython
